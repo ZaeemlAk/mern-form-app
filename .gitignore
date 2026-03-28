@@ -1,19 +1,57 @@
-# Node modules
+# =====================
+# Node Modules
+# =====================
 node_modules/
+*/node_modules/
 
-# Environment variables
+# =====================
+# Environment Variables
+# =====================
 .env
+.env.*
 
-# Uploaded files
-uploads/
-
+# =====================
 # Logs
-logs
+# =====================
+logs/
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# OS files
+# =====================
+# OS Files
+# =====================
 .DS_Store
+Thumbs.db
 
-# Build folders
-dist/
+# =====================
+# Build Folders
+# =====================
 build/
+dist/
+frontend/build/
+
+# =====================
+# Uploads (Backend)
+# =====================
+uploads/
+backend/uploads/
+
+# =====================
+# Cache & Temp
+# =====================
+.cache/
+.tmp/
+coverage/
+
+# =====================
+# IDE Files
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# Misc
+# =====================
+*.local
